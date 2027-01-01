@@ -1,6 +1,6 @@
 # Accessibility QA Tracker & Remediation Dashboard
 
-## Project introduction
+## Overview
 
 I built this two-page Power BI report to help a higher-education accessibility team plan assignments, spot possible delays and decide where training could make the biggest difference.
 
@@ -12,7 +12,7 @@ Download the PBIX and open it in Power BI Desktop to explore the report. The scr
 
 ## Table of contents
 
-1. [Project introduction](#project-introduction)
+1. [Overview](#overview)
 2. [Table of contents](#table-of-contents)
 3. [Why this project matters](#why-this-project-matters)
 4. [Project snapshot](#project-snapshot)
