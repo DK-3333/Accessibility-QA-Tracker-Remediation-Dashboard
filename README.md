@@ -34,7 +34,7 @@ A shared tracker helps a team keep individual assignments up to date. During a p
 
 | Who is using the report? | What decision can it support? |
 | --- | --- |
-| Department head | How does demand vary across months and years? Which figures should we review against our annual service targets? |
+| Department head | How does demand vary across years? Which figures should we review against our annual service targets? |
 | Supervisor | Where is work accumulating? Should we investigate a delay in remediation or review? |
 | Coordinator | Who has active assignments, and which high-priority files need attention before we assign more work? |
 | QA team | Which barriers keep appearing? Would a workshop, a checklist or a change to a template help prevent them? |
