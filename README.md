@@ -6,7 +6,7 @@ I built this two-page Power BI report to help a higher-education accessibility t
 
 The **Operations** page gives department heads, supervisors and coordinators a view of incoming requests, active assignments, completed work and documents waiting for review. The **QA Findings** page helps reviewers identify recurring barriers and choose examples for workshops with remediators and content creators.
 
-[Power BI report (.pbix)](powerbi/Accessibility_QA_and_Remediation_Dashboard.pbix) · [Excel workbook (.xlsx)](data/accessibility_qa_tracker_synthetic_demo.xlsx) · [Dashboard screenshots](#visual-insights)
+[Power BI report (.pbix)](powerbi/Accessibility_QA_and_Remediation_Dashboard.pbix) · [Excel workbook (.xlsx)](data/accessibility_qa_tracker_synthetic_data.xlsx) · [Dashboard screenshots](#visual-insights)
 
 Download the PBIX and open it in Power BI Desktop to explore the report. The screenshots and tables below cover both pages for readers without Power BI.
 
