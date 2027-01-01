@@ -42,7 +42,7 @@ The QA worksheet is `QA_Issue_Log`. All fields are text.
 | Document ID | Parent document key |
 | Document Name | Repeated title for display |
 | QA Category | Original operational grouping |
-| Barrier Pattern | Specific issue description or follow-up prompt |
+| Barrier Pattern | Specific issue description inside particular category |
 | Testing / Review Method | Illustrative tool or method label |
 | Operational Priority | Urgency for this entry, independent of document priority |
 | Finding Status | Open, Needs Review, Correction In Progress or Resolved |
