@@ -26,7 +26,7 @@ Download the PBIX and open it in Power BI Desktop to explore the report. The scr
 12. [Future improvements](#future-improvements)
 13. [Tools and technologies](#tools-and-technologies)
 14. [Repository contents](#repository-contents)
-15. [How I explain this project](#how-i-explain-this-project)
+15. [Key Takeaways](#key-takeaways)
 
 ## Why this project matters
 
@@ -187,13 +187,15 @@ I based this version on the remediation workflow I know. I would adapt it with t
 | Resource | Contents |
 | --- | --- |
 | [Power BI report](powerbi/Accessibility_QA_and_Remediation_Dashboard.pbix) | Operations and QA pages in the native report file |
-| [Source workbook](data/accessibility_qa_tracker_synthetic_demo.xlsx) | Synthetic document and QA records |
+| [Source workbook](data/accessibility_qa_tracker_synthetic_data.xlsx) | Synthetic document and QA records |
 | [Screenshots](assets/) | Both dashboards and the semantic model |
 | [Data guide](docs/data-guide.md) | Field definitions and counting rules |
 | [Validation notes](docs/validation.md) | Reconciled totals and checks for the report |
 | [QA handoff example](docs/handoff.md) | Sample reviewer instructions and retest plan |
 | [Git ignore rules](.gitignore) | Controls which local Power BI files Git tracks by default |
 
-## How I explain this project
+## Key Takeaways
 
-I built this report for the people who plan and review accessibility work. A department head can compare demand across years, a supervisor can see where work is building up, and a coordinator can check assignments before sending out the next file. The QA team can then look at which barriers recur, compare those patterns with staff and user feedback, and choose a workshop topic backed by the records. That gives the team a specific issue to teach and a way to check whether the training helped.
+Building this project helped me understand how operational data can support accessibility program management. Tracking remediation progress provides visibility into workload distribution and potential bottlenecks, while analyzing recurring QA findings can help teams identify training needs and opportunities for preventive improvement.
+
+One of my key learnings was the importance of combining accessibility expertise with data analytics to support informed decisions around resource allocation, quality assurance, and continuous improvement.
