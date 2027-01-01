@@ -47,7 +47,7 @@ The QA worksheet is `QA_Issue_Log`. All fields are text.
 | Operational Priority | Urgency for this entry, independent of document priority |
 | Finding Status | Open, Needs Review, Correction In Progress or Resolved |
 | Retest Status | Not Retested, Pending Retest or Passed Retest |
-| Review Note | Repeated demonstration placeholder |
+| Review Note | Corrective recommendations or demonstration placeholder |
 
 ## Counting rules
 
