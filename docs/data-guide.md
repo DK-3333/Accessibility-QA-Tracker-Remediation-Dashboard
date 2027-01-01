@@ -1,6 +1,6 @@
 # Source fields and metric rules
 
-[Excel workbook](../data/accessibility_qa_tracker_synthetic_demo.xlsx)
+[Excel workbook](../data/accessibility_qa_tracker_synthetic_data.xlsx)
 
 ## Documents
 
